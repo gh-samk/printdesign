@@ -24,12 +24,12 @@ Produkte: Flyer, Falzflyer, Plakat, Broschüre, Magazin, Buch, Visitenkarte, Bri
 
 ## Installation
 
-**Claude (Web, Desktop, Mobile):** Die Datei `printdesign.skill` aus den Releases herunterladen – oder den Ordner `printdesign/` als ZIP packen – und in den Skill-Einstellungen von Claude hochladen. Je nach Organisation kann das Hochladen eigener Skills eingeschränkt sein.
+**Claude (Web, Desktop, Mobile):** Das Repo über „Code → Download ZIP“ herunterladen, nur den Ordner `printdesign/` als ZIP packen und diese Datei in den Skill-Einstellungen von Claude hochladen. Je nach Organisation kann das Hochladen eigener Skills eingeschränkt sein.
 
 **Claude Code:** Den Ordner `printdesign/` nach `~/.claude/skills/` kopieren (für alle Projekte) oder nach `.claude/skills/` im jeweiligen Projekt.
 
 ```bash
-git clone https://github.com/<dein-account>/printdesign.git
+git clone https://github.com/gh-samk/printdesign.git
 cp -r printdesign/printdesign ~/.claude/skills/
 ```
 
